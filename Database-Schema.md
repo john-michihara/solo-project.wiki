@@ -25,8 +25,8 @@
 | id | integer | not null, primary key |
 | userId | integer | not null |
 | notebookId | integer | not null |
-| title | string | |
-| content | string | |
+| title | string | not null |
+| content | string | not null |
 | color | string | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
