@@ -8,3 +8,15 @@
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
+## `notes`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| userId | integer | not null |
+| notebookId | integer | not null |
+| title | string | |
+| content | string | |
+| color | string | not null |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
+
