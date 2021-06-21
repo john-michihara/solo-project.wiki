@@ -31,7 +31,7 @@
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
-`userId` references `users` table
+`userId` references `users` table  
 `notebookId` references `notebooks` table
 
 ## `tags`
@@ -50,5 +50,5 @@
 | tagId | integer | not null |
 | noteId | integer | not null |
 
-`tagId` references `tags` table
+`tagId` references `tags` table  
 `noteId` references `notes` table
