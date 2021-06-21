@@ -17,7 +17,7 @@
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
-`userId` references `users` table
+* `userId` references `users` table
 
 ## `notes`
 | column name | data type | details |
@@ -31,8 +31,8 @@
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
-`userId` references `users` table  
-`notebookId` references `notebooks` table
+* `userId` references `users` table
+* `notebookId` references `notebooks` table
 
 ## `tags`
 | column name | data type | details |
@@ -41,7 +41,7 @@
 | userId | integer | not null |
 | name | string | not null |
 
-`userId` references `users` table
+* `userId` references `users` table
 
 ## `usedTags`
 | column name | data type | details |
@@ -50,5 +50,5 @@
 | tagId | integer | not null |
 | noteId | integer | not null |
 
-`tagId` references `tags` table  
-`noteId` references `notes` table
+* `tagId` references `tags` table
+* `noteId` references `notes` table
