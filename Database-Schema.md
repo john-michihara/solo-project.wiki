@@ -13,6 +13,7 @@
 | --- | --- | --- |
 | id | integer | not null, primary key |
 | userId | integer | not null |
+| title | string | not null |
 | coverUrl | string | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
